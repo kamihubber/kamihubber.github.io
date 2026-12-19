@@ -778,6 +778,44 @@
       align-items: center;
     }
 
+    .contact-invite {
+      width: 100%;
+      max-width: 720px;
+      margin-bottom: 2.2rem;
+    }
+
+    .contact-invite-title {
+      max-width: 700px;
+      margin: 0 auto 0.85rem;
+      font-family: 'Orbitron', sans-serif;
+      font-size: clamp(1.05rem, 2.4vw, 1.4rem);
+      font-weight: 700;
+      line-height: 1.5;
+      letter-spacing: 0.01em;
+      color: #f2f5f8;
+      text-wrap: balance;
+    }
+
+    .contact-invite-title .prompt-mark {
+      font-family: 'JetBrains Mono', monospace;
+      color: var(--cyan);
+      margin-right: 0.45rem;
+      text-shadow: 0 0 12px rgba(46,230,214,0.5);
+    }
+
+    .contact-invite-copy {
+      max-width: 620px;
+      margin: 0 auto;
+      color: var(--text-soft);
+      font-size: 0.94rem;
+      line-height: 1.8;
+    }
+
+    .contact-invite-copy .invite-action {
+      display: inline-block;
+      color: var(--cyan);
+    }
+
     .contact-panel {
       width: 100%;
       max-width: 620px;
@@ -804,6 +842,7 @@
       color: var(--text);
       text-decoration: none;
       border-bottom: 1px dashed var(--cyan-dim);
+      overflow-wrap: anywhere;
     }
 
     .contact-panel a:hover { color: var(--cyan); border-color: var(--cyan); }
@@ -851,6 +890,14 @@
       }
       .service-card { padding: 1.25rem 1.2rem 1.15rem; }
       .service-watermark { font-size: 4.6rem; }
+      .contact-panel { padding: 1.6rem 1.25rem; }
+      .contact-panel .term-line {
+        flex-direction: column;
+        gap: 0.15rem;
+        margin-bottom: 1rem;
+      }
+      .contact-panel .term-line:last-child { margin-bottom: 0; }
+      .contact-panel .term-line .k { min-width: 0; }
     }
 
     @media (max-width: 360px) {
@@ -1093,6 +1140,16 @@
   <!-- Contact -->
   <section id="contact">
     <h2><span class="tag">05 //</span> Connect</h2>
+    <div class="contact-invite">
+      <h3 class="contact-invite-title">
+        <span class="prompt-mark" aria-hidden="true">&gt;</span>
+        Have a technical challenge or a project in mind?
+      </h3>
+      <p class="contact-invite-copy">
+        Whether you need hands-on development, architectural guidance, codebase improvement,
+        or technical mentoring, <span class="invite-action">let's discuss how I can help.</span>
+      </p>
+    </div>
     <div class="contact-panel">
       <div class="term-line"><span class="k">email</span> <a href="mailto:giomri@gmail.com">giomri@gmail.com</a></div>
       <div class="term-line"><span class="k">linkedin</span> <a href="#">linkedin.com/in/freemindkamran/</a></div>
